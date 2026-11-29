@@ -1,6 +1,7 @@
 #pragma once
 #include <vector>
 #include <string>
+#include "think.hpp"
 void train(
 		std::initializer_list<int> arrangement,
 		std::vector<std::vector<float>> data,
@@ -16,3 +17,4 @@ void test(
 		std::string folder, 
 		int ep0ch
 		);
+float test(Network& net, std::vector<std::vector<float>> data, std::vector<int> labels);

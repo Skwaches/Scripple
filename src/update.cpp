@@ -15,7 +15,7 @@ void update(){
 	// Cap frame rate for drawing.
 	static Uint64 previous = SDL_GetTicks(),
 				  elapsed = 0;
-	static const Uint64 fps = 240,
+	static const Uint64 fps = 500,
 	 			 	    delay = 1000/fps;
 	Uint64 current = SDL_GetTicks();
 	elapsed += current - previous; 

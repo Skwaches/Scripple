@@ -16,7 +16,7 @@ Grid FONTS(
 		);
 
 std::string baseFolder = "../assets/Number-Recognition";
-Network MACHINE("epoch-10.bin");
+Network MACHINE("son.bin");
 
 //Data
 std::vector<std::vector<float>> Testing_data, Training_data;
@@ -31,11 +31,10 @@ void load_Training(){
 	Training_labels = loadLabels(baseFolder + "/Training/labels.idx1-ubyte");
 }
 
-int maxEpoch = 10;
-void test(std::string folder){
+void test(std::string folder,int maxEpoch = 10){
 	test(Testing_data, Testing_labels, Training_data, Training_labels, baseFolder + "/Models/" + folder, maxEpoch);
 }
-void train(std::string folder){
+void train(std::string folder, int maxEpoch = 10){
 	train({784, 128, 128, 10}, Training_data, Training_labels, baseFolder + "/Models/" + folder, maxEpoch);
 }
 
